@@ -15,6 +15,10 @@ PT : provider token d'App Store Connect (le nombre après pt= dans un lien de ca
 DERNIER, après tous les générateurs : ils réécrivent les liens nus, et check_site.py signale toute page oubliée.
 Seuls les liens vers l'app TCF DELF TEF (id6790412304) sont touchés. Idempotent : remplace pt/ct/mt existants.
 
+Pages produit personnalisées (21/11/2026) : sur les pages Canada et naturalisation (FR et EN, pas ES ni AR : ces pages
+App Store n'ont pas de version espagnole ni arabe), le lien porte aussi `ppid`, et l'App Store ouvre la page du même
+sujet au lieu de la fiche générale. PPID_IRN reste vide tant qu'Apple n'a pas validé la page « Naturalisation ».
+
 Usage : python3 _build/app_links.py
 """
 import glob
@@ -34,6 +38,25 @@ CENTRES_BLOG = {"tcf-canada-dates-2026", "calendrier-delf-dalf-2026-2027", "prix
 TRAINING_FR = {"examens-blancs", "examens", "logiciel-tcf", "plan-etude", "questions", "contenu", "correction-ia", "audio"}
 EXAMS_FR = {"tcf-canada", "tcf-irn", "tcf-quebec", "tef-canada", "delf-b1", "delf-b2", "dalf", "score-tcf-699"}
 _LOC = {}
+
+# Pages produit personnalisées App Store (scripts/asc_release/cpp_v2.py du dépôt de l'app).
+PPID_CANADA = "599df12d-b8f9-4db4-bfaa-152305d70851"   # « Canada · NCLC 7 » : fr-FR, fr-CA, en-US, en-GB, en-CA
+PPID_IRN = None   # « Naturalisation · TCF IRN » 6bb3740e-12d8-4818-976d-49c392f4f8ed : à poser une fois validée par Apple
+IRN_SLUGS = {"naturalisation-2026-niveau-b2", "b1-ou-b2-nationalite-francaise", "carte-de-resident-b1-2026", "french-citizenship-b2"}
+CANADA_MOTS = ("tcf-canada", "tef-canada", "nclc", "clb-7", "score-tcf-699")
+
+
+def page_perso(rel_path):
+    """Chemin d'une page → ppid de la page produit personnalisée du même sujet, ou None (fiche générale)."""
+    parts = [x for x in rel_path.replace(os.sep, "/").split("/") if x and x != "index.html"]
+    if not parts or parts[0] in ("es", "ar"):
+        return None
+    slug = parts[-1]
+    if "irn" in slug.split("-") or slug in IRN_SLUGS:
+        return PPID_IRN
+    if any(m in slug for m in CANADA_MOTS):
+        return PPID_CANADA
+    return None
 
 
 FINDER = {"test-centre-near-me", "centro-de-examen-cerca-de-mi"}   # /en/, /ar/ et /es/ (26/10/2026)
@@ -84,10 +107,10 @@ def campaign(rel_path):
     return "web-fr-blog"
 
 
-def with_campaign(base, query, ct):
+def with_campaign(base, query, ct, ppid=None):
     keep = [(k, v) for k, v in parse_qsl((query or "").lstrip("?").replace("&amp;", "&"), keep_blank_values=True)
-            if k not in ("pt", "ct", "mt")]
-    q = urlencode(keep + [("pt", PT), ("ct", ct), ("mt", "8")])
+            if k not in ("pt", "ct", "mt", "ppid")]
+    q = urlencode(keep + ([("ppid", ppid)] if ppid else []) + [("pt", PT), ("ct", ct), ("mt", "8")])
     return f'href="{base}?{q.replace("&", "&amp;")}"'
 
 
@@ -101,8 +124,8 @@ def main():
         if rel.startswith(("_build", ".git")):
             continue
         s = open(f, encoding="utf-8").read()
-        ct = campaign(rel)
-        new, k = LINK.subn(lambda m: with_campaign(m.group(1), m.group(2), ct), s)
+        ct, ppid = campaign(rel), page_perso(rel)
+        new, k = LINK.subn(lambda m: with_campaign(m.group(1), m.group(2), ct, ppid), s)
         if k and new != s:
             open(f, "w", encoding="utf-8").write(new)
             n_files += 1
