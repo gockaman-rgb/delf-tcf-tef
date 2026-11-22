@@ -17,7 +17,7 @@ Seuls les liens vers l'app TCF DELF TEF (id6790412304) sont touchés. Idempotent
 
 Pages produit personnalisées (21/11/2026) : sur les pages Canada et naturalisation (FR et EN, pas ES ni AR : ces pages
 App Store n'ont pas de version espagnole ni arabe), le lien porte aussi `ppid`, et l'App Store ouvre la page du même
-sujet au lieu de la fiche générale. PPID_IRN reste vide tant qu'Apple n'a pas validé la page « Naturalisation ».
+sujet au lieu de la fiche générale. Les deux pages ont été validées par Apple le 22/11/2026.
 
 Usage : python3 _build/app_links.py
 """
@@ -41,7 +41,7 @@ _LOC = {}
 
 # Pages produit personnalisées App Store (scripts/asc_release/cpp_v2.py du dépôt de l'app).
 PPID_CANADA = "599df12d-b8f9-4db4-bfaa-152305d70851"   # « Canada · NCLC 7 » : fr-FR, fr-CA, en-US, en-GB, en-CA
-PPID_IRN = None   # « Naturalisation · TCF IRN » 6bb3740e-12d8-4818-976d-49c392f4f8ed : à poser une fois validée par Apple
+PPID_IRN = "6bb3740e-12d8-4818-976d-49c392f4f8ed"   # « Naturalisation · TCF IRN » : fr-FR, en-US (validée par Apple le 22/11/2026)
 IRN_SLUGS = {"naturalisation-2026-niveau-b2", "b1-ou-b2-nationalite-francaise", "carte-de-resident-b1-2026", "french-citizenship-b2"}
 CANADA_MOTS = ("tcf-canada", "tef-canada", "nclc", "clb-7", "score-tcf-699")
 
