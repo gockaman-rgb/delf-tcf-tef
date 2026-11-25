@@ -106,7 +106,7 @@ describe their limits without playing them down.</p>
 carries its update date and points to the official source to consult before any binding step.</p>
 
 <h2 id="error">Report an error</h2>
-<p>If you find an inaccuracy, write to us: <strong>gockaman@gmail.com</strong>. If possible, name the page concerned and
+<p>If you find an inaccuracy, write to us: <strong>tcfdelftef@gmail.com</strong>. If possible, name the page concerned and
 the official source that makes you think we are wrong. Substantive corrections are applied and the article's update
 date is changed accordingly.</p>
 <p>It is the best service you can do us — and every reader after you.</p>
@@ -120,7 +120,7 @@ date is changed accordingly.</p>
 <tr><td>Publisher and publication director</td><td><strong>Ozgur Cetin</strong></td></tr>
 <tr><td>Address</td><td>20 rue Parmentier, 77500 Chelles, France</td></tr>
 <tr><td>Name on the App Store</td><td>Cetin Ozgur</td></tr>
-<tr><td>Contact</td><td>gockaman@gmail.com</td></tr>
+<tr><td>Contact</td><td>tcfdelftef@gmail.com</td></tr>
 <tr><td>Hosting</td><td>GitHub Pages — GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States</td></tr>
 <tr><td>Intellectual property</td><td>Original content © 2026 delf-tcf-tef.fr</td></tr>
 <tr><td>Personal data</td><td>See the <a href="/confidentialite/" hreflang="fr">privacy policy</a> (in French)</td></tr>
@@ -219,7 +219,7 @@ página lleva su fecha de actualización y remite a la fuente oficial que convie
 vinculante.</p>
 
 <h2 id="error">Avisar de un error</h2>
-<p>Si detectas una inexactitud, escríbenos: <strong>gockaman@gmail.com</strong>. Indica, si es posible, la página
+<p>Si detectas una inexactitud, escríbenos: <strong>tcfdelftef@gmail.com</strong>. Indica, si es posible, la página
 afectada y la fuente oficial que te hace pensar que nos equivocamos. Las correcciones de fondo se aplican y la fecha de
 actualización del artículo se modifica en consecuencia.</p>
 <p>Es el mejor servicio que puedes hacernos — y a todos los lectores que vengan después.</p>
@@ -233,7 +233,7 @@ actualización del artículo se modifica en consecuencia.</p>
 <tr><td>Editor y director de la publicación</td><td><strong>Ozgur Cetin</strong></td></tr>
 <tr><td>Dirección</td><td>20 rue Parmentier, 77500 Chelles, Francia</td></tr>
 <tr><td>Nombre en el App Store</td><td>Cetin Ozgur</td></tr>
-<tr><td>Contacto</td><td>gockaman@gmail.com</td></tr>
+<tr><td>Contacto</td><td>tcfdelftef@gmail.com</td></tr>
 <tr><td>Alojamiento</td><td>GitHub Pages — GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, Estados Unidos</td></tr>
 <tr><td>Propiedad intelectual</td><td>Contenidos originales © 2026 delf-tcf-tef.fr</td></tr>
 <tr><td>Datos personales</td><td>Ver la <a href="/confidentialite/" hreflang="fr">política de privacidad</a> (en francés)</td></tr>
@@ -329,7 +329,7 @@ BODY["ar"] = """<h1>عن هذا الموقع ومنهجه التحريري</h1>
 وتحيل إلى المصدر الرسمي الذي ينبغي مراجعته قبل أي خطوة ملزمة.</p>
 
 <h2 id="error">الإبلاغ عن خطأ</h2>
-<p>إذا لاحظت خطأً، فراسلنا: <strong><bdi>gockaman@gmail.com</bdi></strong>. اذكر إن أمكن الصفحة المعنية والمصدر الرسمي
+<p>إذا لاحظت خطأً، فراسلنا: <strong><bdi>tcfdelftef@gmail.com</bdi></strong>. اذكر إن أمكن الصفحة المعنية والمصدر الرسمي
 الذي يجعلك تعتقد أننا أخطأنا. تُطبَّق التصحيحات الجوهرية ويُعدَّل تاريخ تحديث المقال تبعًا لذلك.</p>
 <p>هذه أفضل خدمة يمكنك تقديمها لنا — ولكل القرّاء من بعدك.</p>
 
@@ -342,7 +342,7 @@ BODY["ar"] = """<h1>عن هذا الموقع ومنهجه التحريري</h1>
 <tr><td>الناشر ومدير النشر</td><td><strong><bdi>Ozgur Cetin</bdi></strong></td></tr>
 <tr><td>العنوان</td><td><bdi>20 rue Parmentier, 77500 Chelles, France</bdi></td></tr>
 <tr><td>الاسم على App Store</td><td><bdi>Cetin Ozgur</bdi></td></tr>
-<tr><td>التواصل</td><td><bdi>gockaman@gmail.com</bdi></td></tr>
+<tr><td>التواصل</td><td><bdi>tcfdelftef@gmail.com</bdi></td></tr>
 <tr><td>الاستضافة</td><td><bdi>GitHub Pages — GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107</bdi>، الولايات المتحدة</td></tr>
 <tr><td>الملكية الفكرية</td><td>محتوى أصلي © 2026 <bdi>delf-tcf-tef.fr</bdi></td></tr>
 <tr><td>البيانات الشخصية</td><td>انظر <a href="/confidentialite/" hreflang="fr">سياسة الخصوصية</a> (بالفرنسية)</td></tr>

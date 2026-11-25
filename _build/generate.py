@@ -385,7 +385,7 @@ et Québec.</p>""",
  "h1": "Support de l'application",
  "intro": "Une question, un problème, une suggestion sur l'app « TCF DELF TEF : Tests 2026 » ? Écrivez-nous : nous répondons généralement sous 48 heures.",
  "body": """<div class="facts"><strong>Contact</strong>
-<p><a href="mailto:gockaman@gmail.com">gockaman@gmail.com</a></p></div>
+<p><a href="mailto:tcfdelftef@gmail.com">tcfdelftef@gmail.com</a></p></div>
 <h2>Questions fréquentes</h2>
 <div class="faq">
 <details><summary>Comment restaurer mon abonnement Premium ?</summary>

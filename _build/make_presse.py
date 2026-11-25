@@ -76,7 +76,7 @@ du relevé indiquée sur la page et un lien vers celle-ci. Nous signalons nos pr
 changent sans préavis, et la source officielle fait foi.</p>
 
 <h2 id="contact">Contact</h2>
-<p>Ozgur Cetin — <strong>gockaman@gmail.com</strong>. Réponse sous 48 h aux demandes de données, d'extraits par pays ou de
+<p>Ozgur Cetin — <strong>tcfdelftef@gmail.com</strong>. Réponse sous 48 h aux demandes de données, d'extraits par pays ou de
 vérification d'un chiffre ; nous corrigeons le jour même une erreur signalée.</p>
 """
 
@@ -128,7 +128,7 @@ on the page and a link to it. We state our own limits: fees, dates and rules cha
 prevails.</p>
 
 <h2 id="contact">Contact</h2>
-<p>Ozgur Cetin — <strong>gockaman@gmail.com</strong>. Replies within 48 h to requests for data, country extracts or the
+<p>Ozgur Cetin — <strong>tcfdelftef@gmail.com</strong>. Replies within 48 h to requests for data, country extracts or the
 verification of a figure; a reported error is corrected the same day.</p>
 """
 
