@@ -129,3 +129,25 @@
 /centres/delf-france/
 /en/tcf-canada-lebanon/
 /questions/
+# 13/12/2026 : 21 pages fermées, leurs sujets passent sur un autre site (décision du propriétaire, plan du 12/12)
+/blog/calendrier-delf-dalf-2026-2027/
+/en/delf-exam-dates-2027/
+/centres/tcf-algerie/
+/centres/tcf-alger/
+/centres/tcf-oran/
+/centres/tcf-annaba/
+/en/tcf-canada-usa/
+/en/tcf-canada-uk/
+/en/tcf-canada-india/
+/en/tcf-canada-test-centres/
+/blog/ou-passer-le-delf-en-france/
+/centres/delf-paris/
+/tcf-irn/
+/en/delf-usa/
+/en/delf-uk/
+/en/delf-b2-practice-test/
+/centres/tcf-tunisie/
+/centres/tcf-sfax/
+/en/delf-b1/
+/delf-b2/
+/blog/exercices-structures-langue-tcf/
