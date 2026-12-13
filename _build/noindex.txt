@@ -151,3 +151,15 @@
 /en/delf-b1/
 /delf-b2/
 /blog/exercices-structures-langue-tcf/
+# 13/12/2026 : 11 pages « où passer le test au Canada » fermées, le sujet passe sur un autre site (accord du propriétaire le 13/12)
+/blog/ou-passer-le-tcf-canada-au-canada/
+/centres/tcf-canada/
+/centres/tcf-montreal/
+/centres/tcf-toronto/
+/centres/tcf-quebec-ville/
+/en/tcf-canada-toronto/
+/en/tcf-canada-montreal/
+/en/tcf-canada-vancouver/
+/en/tcf-canada-ottawa/
+/en/tcf-canada-quebec-city/
+/en/tcf-canada-calgary/
